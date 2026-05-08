@@ -1,0 +1,6 @@
+{
+  "name": "Automated Resume Screener",
+  "description": "An AI-powered application for extracting skills, scoring resumes against job descriptions, and ranking candidates. Created by D.karthik.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["AI Parsing", "Resume Scoring", "Ranking Dashboard"]
+}
